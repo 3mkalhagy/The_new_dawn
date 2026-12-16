@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "designNote": "فصائل خصوم غير نظامية للعبة؛ أوصاف عامة وتوازنات لعب وليست إرشادات واقعية.",
+  "groups": [
+    {
+      "id": "persia_hashashin",
+      "regionId": "persia",
+      "name": "جماعات الحشاشين",
+      "type": "secretive_network",
+      "behavior": "تظهر كخصم قصصي وشبكة نفوذ محلية؛ أحداثها قائمة على السمعة والمهام والكمائن المجردة داخل اللعبة."
+    },
+    {
+      "id": "golden_horde_raiders",
+      "regionId": "golden_horde",
+      "name": "قُطّاع طرق السهوب",
+      "type": "steppe_raiders",
+      "behavior": "مجموعات متنقلة تظهر على طرق القوافل في أحداث اللعبة."
+    },
+    {
+      "id": "anatolia_roadmen",
+      "regionId": "anatolia",
+      "name": "لصوص الطرق الجبلية",
+      "type": "mountain_bandits",
+      "behavior": "خصوم محليون في الممرات والطرق الجبلية."
+    },
+    {
+      "id": "iraq_river_bandits",
+      "regionId": "iraq",
+      "name": "لصوص الأنهار",
+      "type": "river_bandits",
+      "behavior": "مجموعات تعترض حركة التجارة النهرية في أحداث اللعبة."
+    },
+    {
+      "id": "levant_border_bandits",
+      "regionId": "levant",
+      "name": "عصابات الثغور",
+      "type": "frontier_bandits",
+      "behavior": "مجموعات حدودية متفرقة."
+    },
+    {
+      "id": "arab_desert_raiders",
+      "regionId": "arabia",
+      "name": "غزاة الصحراء",
+      "type": "desert_raiders",
+      "behavior": "مجموعات متنقلة قرب طرق القوافل."
+    },
+    {
+      "id": "maghreb_tribal_raiders",
+      "regionId": "maghreb",
+      "name": "عصابات القبائل والطرق",
+      "type": "tribal_bandits",
+      "behavior": "مجموعات محلية تختلف بين الساحل والداخل."
+    },
+    {
+      "id": "iberian_border_outlaws",
+      "regionId": "iberia",
+      "name": "خارجون عن القانون في الثغور",
+      "type": "border_outlaws",
+      "behavior": "مجموعات حدودية تتبدل تبعاً للسيطرة السياسية."
+    }
+  ]
+}

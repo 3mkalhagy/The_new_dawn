@@ -1,0 +1,34 @@
+{
+  "system": "Diplomacy and Dynastic Politics",
+  "inspiredBy": "Knights of Honor II: Sovereign",
+  "relationRange": { "min": -100, "max": 100 },
+  "trustRange": { "min": 0, "max": 100 },
+  "allianceSupport": {
+    "base": 20,
+    "relationDivisor": 2,
+    "trustDivisor": 4,
+    "defensivePactBonus": 38,
+    "offensivePactBonus": 30,
+    "royalMarriageBonus": 18,
+    "betrayalPenalty": 18,
+    "grievancePenalty": 3,
+    "maximum": 95,
+    "minimum": 0,
+    "note": "AI decision weight; not a guaranteed battle intervention."
+  },
+  "treaties": ["NonAggression", "DefensivePact", "OffensivePact", "TradeAgreement", "MilitaryAccess", "Truce"],
+  "royalMarriage": {
+    "relationBonus": 22,
+    "successionClaimRequiresExplicitFlag": true,
+    "spouseCanOnlyBeInOneActiveRoyalMarriage": true
+  },
+  "vassalage": {
+    "types": ["Scutage", "March", "SacredLand"],
+    "scutageTributeMultiplier": 2.0,
+    "marchTributeMultiplier": 0.0,
+    "sacredLandTributeMultiplier": 0.0,
+    "autonomyRange": [0, 100]
+  },
+  "diplomaticMemory": true,
+  "relationEvents": ["gift", "trade", "royal_marriage", "war", "truce", "treaty_breach", "aid_in_war", "insult", "territorial_grievance"]
+}

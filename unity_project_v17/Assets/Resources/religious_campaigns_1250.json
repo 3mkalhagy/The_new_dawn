@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "name": "نظام الحملات الدينية",
+  "description": "أشجار قوات خيالية تاريخية الطابع تُفتح بحدث دعوة رسمي؛ لا تُتاح بالتجنيد العادي.",
+  "campaigns": [
+    {
+      "id": "jihad_call",
+      "name": "دعوة الجهاد",
+      "triggerAnyOf": [
+        "caliph",
+        "amir_al_muminin"
+      ],
+      "issuerLabels": [
+        "الخليفة",
+        "أمير المؤمنين"
+      ],
+      "unlockFamilies": [
+        "mujahideen",
+        "knights_of_islam"
+      ],
+      "durationDays": 180,
+      "requiresFormalProclamation": true
+    },
+    {
+      "id": "crusade_call",
+      "name": "دعوة الحملة الصليبية",
+      "triggerAnyOf": [
+        "pope",
+        "christian_king"
+      ],
+      "issuerLabels": [
+        "البابا",
+        "ملك مسيحي"
+      ],
+      "unlockFamilies": [
+        "templars",
+        "cross_forces"
+      ],
+      "durationDays": 180,
+      "requiresFormalProclamation": true
+    }
+  ],
+  "families": [
+    {
+      "id": "mujahideen",
+      "name": "المجاهدون",
+      "campaignId": "jihad_call",
+      "branches": [
+        {
+          "id": "mujahideen_infantry",
+          "name": "مشاة المجاهدين",
+          "troops": [
+            {
+              "id": "mujahid_foot",
+              "name": "مجاهد راجل",
+              "tier": 1
+            },
+            {
+              "id": "mujahid_veteran_foot",
+              "name": "مجاهد مخضرم",
+              "tier": 2
+            }
+          ]
+        },
+        {
+          "id": "mujahideen_ranged",
+          "name": "رماة المجاهدين",
+          "troops": [
+            {
+              "id": "mujahid_archer",
+              "name": "رامي المجاهدين",
+              "tier": 1
+            },
+            {
+              "id": "mujahid_veteran_archer",
+              "name": "رامٍ مخضرم",
+              "tier": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knights_of_islam",
+      "name": "فرسان الإسلام",
+      "campaignId": "jihad_call",
+      "branches": [
+        {
+          "id": "islam_cavalry",
+          "name": "فرسان الإسلام",
+          "troops": [
+            {
+              "id": "islam_knight",
+              "name": "فارس الإسلام",
+              "tier": 1
+            },
+            {
+              "id": "islam_veteran_knight",
+              "name": "فارس الإسلام المخضرم",
+              "tier": 2
+            }
+          ]
+        },
+        {
+          "id": "islam_guard",
+          "name": "حرس فرسان الإسلام",
+          "troops": [
+            {
+              "id": "islam_guard",
+              "name": "حارس راكب",
+              "tier": 1
+            },
+            {
+              "id": "islam_elite_guard",
+              "name": "حرس راكب نخبة",
+              "tier": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "templars",
+      "name": "فرسان الهيكل",
+      "campaignId": "crusade_call",
+      "branches": [
+        {
+          "id": "templar_infantry",
+          "name": "مشاة فرسان الهيكل",
+          "troops": [
+            {
+              "id": "templar_sergeant",
+              "name": "رقيب الهيكل",
+              "tier": 1
+            },
+            {
+              "id": "templar_veteran",
+              "name": "فارس هيكل مخضرم",
+              "tier": 2
+            }
+          ]
+        },
+        {
+          "id": "templar_cavalry",
+          "name": "فرسان الهيكل",
+          "troops": [
+            {
+              "id": "templar_knight",
+              "name": "فارس الهيكل",
+              "tier": 1
+            },
+            {
+              "id": "templar_knight_elite",
+              "name": "فارس الهيكل النخبة",
+              "tier": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cross_forces",
+      "name": "قوات الصليب",
+      "campaignId": "crusade_call",
+      "branches": [
+        {
+          "id": "cross_infantry",
+          "name": "مشاة الصليب",
+          "troops": [
+            {
+              "id": "cross_foot",
+              "name": "مشاة الصليب",
+              "tier": 1
+            },
+            {
+              "id": "cross_veteran_foot",
+              "name": "مشاة الصليب المخضرمون",
+              "tier": 2
+            }
+          ]
+        },
+        {
+          "id": "cross_cavalry",
+          "name": "خيالة الصليب",
+          "troops": [
+            {
+              "id": "cross_rider",
+              "name": "خيال الصليب",
+              "tier": 1
+            },
+            {
+              "id": "cross_veteran_rider",
+              "name": "خيال الصليب المخضرم",
+              "tier": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

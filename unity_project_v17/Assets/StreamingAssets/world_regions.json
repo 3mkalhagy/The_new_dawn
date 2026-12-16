@@ -1,0 +1,351 @@
+{
+  "year": 1250,
+  "mapProjection": "schematic-equirectangular-prototype",
+  "coordinateNote": "Planning coordinates only; not GIS coordinates or historically precise borders. بلاد الترك القديمة منطقة إقليمية واسعة في سهوب آسيا الوسطى؛ حدودها تمثيلية وليست حدوداً سياسية دقيقة.",
+  "regions": [
+    {
+      "id": "andalusia",
+      "name": "الأندلس",
+      "area": "جنوب أيبيريا",
+      "owner": "granada",
+      "importance": 0.8
+    },
+    {
+      "id": "castile_region",
+      "name": "قشتالة",
+      "area": "وسط وشمال أيبيريا",
+      "owner": "castile",
+      "importance": 0.8
+    },
+    {
+      "id": "egypt",
+      "name": "مصر",
+      "area": "وادي النيل",
+      "owner": "mamluks",
+      "importance": 1.0
+    },
+    {
+      "id": "levant",
+      "name": "بلاد الشام",
+      "area": "شرق المتوسط",
+      "owner": "mamluks",
+      "importance": 0.95
+    },
+    {
+      "id": "anatolia",
+      "name": "الأناضول",
+      "area": "آسيا الصغرى",
+      "owner": "byzantine_successor",
+      "importance": 0.9
+    },
+    {
+      "id": "maghreb",
+      "name": "المغرب",
+      "area": "شمال أفريقيا الغربية",
+      "owner": "hafsids",
+      "importance": 0.75
+    },
+    {
+      "id": "central_anatolia",
+      "name": "الأناضول الأوسط",
+      "area": "أنقرة وقيصرية",
+      "owner": "rum_seljuk",
+      "importance": 0.85
+    },
+    {
+      "id": "eastern_anatolia",
+      "name": "الأناضول الشرقي",
+      "area": "سيواس وممرات الشرق",
+      "owner": "rum_seljuk",
+      "importance": 0.75
+    },
+    {
+      "id": "southern_anatolia",
+      "name": "جنوب الأناضول",
+      "area": "أنطاليا والساحل الجنوبي",
+      "owner": "rum_seljuk",
+      "importance": 0.8
+    },
+    {
+      "id": "northwest_anatolia",
+      "name": "شمال غرب الأناضول",
+      "area": "بورصة ومحيطها",
+      "owner": "nicean_empire",
+      "importance": 0.85
+    },
+    {
+      "id": "old_turks",
+      "name": "بلاد الترك القديمة",
+      "area": "سهوب كازاخستان الجنوبية، حوض سيحون، وما وراء النهر الشرقي",
+      "owner": "turk_kingdom",
+      "importance": 0.9,
+      "territorialBoundary": [
+        {
+          "longitude": 54.0,
+          "latitude": 48.5
+        },
+        {
+          "longitude": 60.0,
+          "latitude": 51.0
+        },
+        {
+          "longitude": 69.0,
+          "latitude": 51.5
+        },
+        {
+          "longitude": 78.0,
+          "latitude": 48.0
+        },
+        {
+          "longitude": 81.0,
+          "latitude": 43.0
+        },
+        {
+          "longitude": 78.0,
+          "latitude": 37.0
+        },
+        {
+          "longitude": 71.0,
+          "latitude": 35.5
+        },
+        {
+          "longitude": 63.0,
+          "latitude": 37.0
+        },
+        {
+          "longitude": 56.0,
+          "latitude": 40.5
+        }
+      ],
+      "historicalNote": "حدود مملكة لعب بديلة في سيناريو 1250؛ لا تمثل دولة تركية موحدة قائمة تاريخياً في ذلك العام."
+    }
+  ],
+  "factions": [
+    {
+      "id": "castile",
+      "name": "قشتالة",
+      "government": "Kingdom"
+    },
+    {
+      "id": "granada",
+      "name": "غرناطة النصرية",
+      "government": "Sultanate"
+    },
+    {
+      "id": "mamluks",
+      "name": "سلطنة المماليك",
+      "government": "Sultanate"
+    },
+    {
+      "id": "byzantine_successor",
+      "name": "إمبراطورية نيقية",
+      "government": "Empire"
+    },
+    {
+      "id": "mongol",
+      "name": "الإمبراطورية المغولية",
+      "government": "Empire"
+    },
+    {
+      "id": "hafsids",
+      "name": "الحفصيون",
+      "government": "Sultanate"
+    },
+    {
+      "id": "nicean_empire",
+      "name": "إمبراطورية نيقية",
+      "government": "Empire"
+    },
+    {
+      "id": "turk_kingdom",
+      "name": "مملكة الترك",
+      "government": "Kingdom"
+    }
+  ],
+  "locations": [
+    {
+      "id": "granada_city",
+      "name": "غرناطة",
+      "type": "City",
+      "region": "andalusia",
+      "owner": "granada",
+      "x": -3.6,
+      "y": 37.2
+    },
+    {
+      "id": "toledo",
+      "name": "طليطلة",
+      "type": "City",
+      "region": "castile_region",
+      "owner": "castile",
+      "x": -4.0,
+      "y": 39.9
+    },
+    {
+      "id": "cairo",
+      "name": "القاهرة",
+      "type": "City",
+      "region": "egypt",
+      "owner": "mamluks",
+      "x": 31.2,
+      "y": 30.0
+    },
+    {
+      "id": "damascus",
+      "name": "دمشق",
+      "type": "City",
+      "region": "levant",
+      "owner": "mamluks",
+      "x": 36.3,
+      "y": 33.5
+    },
+    {
+      "id": "nicea",
+      "name": "نيقية",
+      "type": "City",
+      "region": "anatolia",
+      "owner": "byzantine_successor",
+      "x": 29.7,
+      "y": 40.4
+    },
+    {
+      "id": "tunis",
+      "name": "تونس",
+      "type": "City",
+      "region": "maghreb",
+      "owner": "hafsids",
+      "x": 10.2,
+      "y": 36.8
+    },
+    {
+      "id": "ankara",
+      "name": "أنقرة",
+      "type": "City",
+      "region": "central_anatolia",
+      "owner": "rum_seljuk",
+      "x": 32.8543,
+      "y": 39.9255
+    },
+    {
+      "id": "kayseri",
+      "name": "قيصرية (قيسارية)",
+      "type": "City",
+      "region": "central_anatolia",
+      "owner": "rum_seljuk",
+      "x": 35.4907,
+      "y": 38.7312
+    },
+    {
+      "id": "sivas",
+      "name": "سيواس",
+      "type": "City",
+      "region": "eastern_anatolia",
+      "owner": "rum_seljuk",
+      "x": 37.015,
+      "y": 39.7477
+    },
+    {
+      "id": "antalya",
+      "name": "أنطاليا",
+      "type": "City",
+      "region": "southern_anatolia",
+      "owner": "rum_seljuk",
+      "x": 30.7133,
+      "y": 36.8969
+    },
+    {
+      "id": "bursa",
+      "name": "بورصة",
+      "type": "City",
+      "region": "northwest_anatolia",
+      "owner": "nicean_empire",
+      "x": 29.06,
+      "y": 40.1885
+    },
+    {
+      "id": "otrar",
+      "name": "أترار",
+      "type": "City",
+      "region": "old_turks",
+      "owner": "turk_kingdom",
+      "x": 68.25,
+      "y": 42.85
+    },
+    {
+      "id": "sighnaq",
+      "name": "سيغناق",
+      "type": "City",
+      "region": "old_turks",
+      "owner": "turk_kingdom",
+      "x": 66.75,
+      "y": 44.83
+    },
+    {
+      "id": "yasi",
+      "name": "يَسّي (تركستان)",
+      "type": "City",
+      "region": "old_turks",
+      "owner": "turk_kingdom",
+      "x": 68.27,
+      "y": 43.3
+    },
+    {
+      "id": "taraz",
+      "name": "طراز",
+      "type": "City",
+      "region": "old_turks",
+      "owner": "turk_kingdom",
+      "x": 71.37,
+      "y": 42.9
+    },
+    {
+      "id": "balasagun",
+      "name": "بلاساغون",
+      "type": "City",
+      "region": "old_turks",
+      "owner": "turk_kingdom",
+      "x": 75.25,
+      "y": 42.75
+    }
+  ],
+  "titles": [
+    {
+      "id": "caliph",
+      "name": "الخليفة",
+      "regionalControl": 0.6,
+      "religiousLegitimacy": 0.85,
+      "requiresHolySite": true,
+      "holySite": "mecca",
+      "recognitions": 3
+    },
+    {
+      "id": "king_of_al_andalus",
+      "name": "ملك الأندلس",
+      "regionalControl": 0.65,
+      "religiousLegitimacy": 0.0,
+      "requiresHolySite": false,
+      "holySite": null,
+      "recognitions": 0
+    },
+    {
+      "id": "sultan_of_rum",
+      "name": "سلطان الروم",
+      "regionalControl": 0.65,
+      "religiousLegitimacy": 0.3,
+      "requiresHolySite": false,
+      "holySite": null,
+      "recognitions": 1
+    },
+    {
+      "id": "king_of_turks",
+      "name": "ملك الترك",
+      "requiredAreaId": "old_turks",
+      "regionalControl": 0.55,
+      "religiousLegitimacy": 0.0,
+      "requiresHolySite": false,
+      "holySite": null,
+      "recognitions": 2,
+      "description": "لقب سيادي جديد في سيناريو اللعبة؛ يتطلب السيطرة على أكثر من نصف إقليم بلاد الترك القديمة واعتراف قوتين."
+    }
+  ]
+}

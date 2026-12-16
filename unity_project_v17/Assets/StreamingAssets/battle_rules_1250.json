@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "gameTitle": "الفجر الجديد: حرب الأباطرة",
+  "combatModel": "tiered_tactical_counter_system",
+  "matchups": [
+    {"attacker": "cavalry", "defender": "archers", "multiplier": 1.38},
+    {"attacker": "archers", "defender": "infantry", "multiplier": 1.22},
+    {"attacker": "swordsmen", "defender": "spearmen", "multiplier": 1.30},
+    {"attacker": "spearmen", "defender": "cavalry", "multiplier": 1.42},
+    {"attacker": "spearmen", "defender": "swordsmen", "multiplier": 0.84},
+    {"attacker": "archers", "defender": "cavalry", "multiplier": 0.78}
+  ],
+  "tierRules": {
+    "firstTierPower": 1.0,
+    "additionalPowerPerTier": 0.105,
+    "experienceBonusCap": 0.25,
+    "note": "Higher tier increases attack and defense; veteran top-tier spearmen are substantially harder for lower-tier swordsmen to defeat quickly."
+  },
+  "formations": {
+    "shieldWallDefense": 1.22,
+    "spearWallDefense": 1.38,
+    "squareSpearmenDefense": 1.30,
+    "cavalryWedgeAttack": 1.16,
+    "cavalryChargeAttack": 1.24,
+    "looseArchersAttack": 1.08
+  },
+  "terrain": {
+    "highGroundBonus": 1.10,
+    "muddyGroundCavalryAttack": 0.78,
+    "forestCavalryAttack": 0.82,
+    "forestArcherAttack": 0.90
+  },
+  "designNotes": [
+    "Matchups are advantages, not guaranteed victories.",
+    "Army size, unit tier, defense, morale, formation, experience and terrain influence results.",
+    "This data defines simulation rules; 3D animation, navigation, hit detection and visual unit prefabs remain separate scene implementation tasks."
+  ]
+}
